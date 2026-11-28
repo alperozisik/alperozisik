@@ -1,8 +1,18 @@
 # Alper Özışık
 
-At Smartface, I built a debugger that let mobile developers inspect JavaScript running on a phone from their browser. At Oracle, I worked with partner engineers across EMEA on cloud architecture and taught hands-on workshops on OCI, Docker, and Kubernetes.
+At Smartface, I built tools for mobile developers. At Oracle, I worked with partner engineers across EMEA on cloud architecture and taught hands-on workshops on OCI, Docker, and Kubernetes.
 
 [Jump to my Fantasy Grounds extensions](#fantasy-grounds)
+
+## Smartface Cloud IDE and Cloud9
+
+I designed the JavaScript framework that developers used to build native iOS and Android apps at Smartface. I then prototyped a browser-based successor to our Windows IDE and led three developers in building it on Cloud9. I wrote the protocol that sent changed code and assets to a phone in seconds and built the debugger that let developers inspect the JavaScript running on the device from their browser.
+
+**Contributions to Cloud9.** I extended [Cloud9's Tern plugin](https://github.com/c9/c9.ide.language.javascript.tern/pull/1#issuecomment-133353683) so the IDE could load plugins and JavaScript definitions for code completion. A Cloud9 maintainer confirmed the change shipped upstream. I also [fixed Retina icons for custom debugger plugins](https://github.com/c9/core/pull/355) and [fixed build error reporting](https://github.com/c9/core/pull/378) so developers could see why a stylesheet failed to compile.
+
+**Running the IDE on Azure.** I led the move from Cloud9 hosting to Azure in two months, including testing. I co-designed connection routing and wrote the scripts that provisioned a Docker workspace on demand for each developer, checked its heartbeat, and shut it down.
+
+**International customer work.** I led on-site proofs of concept in the US and the Middle East, including a successful technical evaluation with GE Health. I delivered the agreed work for Alshaya on schedule and taught customer teams how to build native mobile apps with JavaScript.
 
 ## Workshops and demos
 
@@ -11,10 +21,6 @@ At Smartface, I built a debugger that let mobile developers inspect JavaScript r
 - **Docker builds.** I created the [sample application and build scripts](https://github.com/oracleimc/devcs-docker-build/commit/5db10685b822aadd21d5e52b99b75d5553962995) for a partner webcast on building containers with Oracle Developer Cloud Service.
 
 For an example of my architecture work, the [OCI–Azure scenarios](https://github.com/alperozisik/oci-azure-interconnect) pair six workload designs with cost estimates.
-
-## Developer tools
-
-While building the Smartface Cloud IDE, I [extended Cloud9's Tern plugin](https://github.com/c9/c9.ide.language.javascript.tern/pull/1#issuecomment-133353683) so the IDE could load JavaScript definitions and plugins. I also [fixed a Retina display issue in Cloud9](https://github.com/c9/core/pull/355) that showed the wrong icons when developers used a custom debugger plugin.
 
 ## Personal Projects
 
